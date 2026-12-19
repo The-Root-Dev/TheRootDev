@@ -21,6 +21,7 @@ Salut ! Moi c'est **Obed Atchon**, futur ingénieur logiciel passionné par le d
 ---
 
 ### Me retrouver & Me contacter
+- **Linkedin** : [Obed Atchon](https://www.linkedin.com/in/obed-atchon)
 - **TikTok** : [@therootdev](https://www.tiktok.com/@therootdev)
 - **E-mail** : `therootdev@outlook.com`
 - **GitHub** : [Mon profil GitHub (@TheRootDev)](https://github.com/The-Root-Dev)
